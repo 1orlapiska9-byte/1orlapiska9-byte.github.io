@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dota Clipper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html">Dota Clipper</a><nav><a href="index.html" class="on">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<main>
+<h1>Dota Clipper</h1>
+<p class="lead">A Windows desktop app that turns Dota 2 Twitch streams into short vertical clips for YouTube Shorts and TikTok.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Watches the public Twitch streams the user picks and records them locally.</li>
+  <li>Finds funny moments using chat activity, audio and speech recognition, and cuts them into 9:16 clips with subtitles.</li>
+  <li>Lets the user review every clip in the app: edit, delete, or mark it for upload.</li>
+  <li>Uploads chosen clips to the user’s <b>own</b> YouTube channel (via YouTube Data API v3) and TikTok account
+    (via TikTok Content Posting API) on a schedule the user sets.</li>
+  <li>Reads view counts of its own uploads so the app learns which clips work best.</li>
+</ul>
+
+<h2>How YouTube is used</h2>
+<p>The user connects a channel with Google’s official sign-in. The app only uploads videos to that channel and reads the
+statistics of those uploads. Everything runs on the user’s computer; tokens are stored locally and never sent to the developer.
+The app uses YouTube API Services — see the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<p><a class="btn" href="privacy.html">Privacy Policy</a> <a class="btn ghost" href="terms.html">Terms of Service</a></p>
+
+<h2>Contact</h2>
+<p><a href="mailto:krivonossergei103@gmail.com">krivonossergei103@gmail.com</a></p>
+</main>
+<footer>Dota Clipper · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></footer>
+</body>
+</html>

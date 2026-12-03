@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Dota Clipper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html">Dota Clipper</a><nav><a href="index.html">Home</a><a href="privacy.html" class="on">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="muted">Last updated: December 3, 2026</p>
+
+<p>Dota Clipper (“the app”) is a desktop application for Windows. It records public Twitch streams of Dota 2 streamers
+that the user chooses, finds funny moments, cuts them into short vertical clips and, if the user connects their own
+accounts, uploads those clips to the user’s own YouTube channel and TikTok account. The app runs entirely on the
+user’s own computer. We do not operate any servers that receive your data.</p>
+
+<h2>YouTube API Services</h2>
+<p>The app uses <b>YouTube API Services</b> to upload videos to your YouTube channel. By connecting a YouTube channel,
+you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+Your data is also handled according to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>What information the app accesses</h2>
+<p>When you connect a YouTube channel through Google’s official sign-in, the app requests these permissions:</p>
+<ul>
+  <li><code>youtube.upload</code> — to upload the clips you choose (or allow the app to choose) to your channel,
+    with the title, description, tags and visibility shown to you before upload;</li>
+  <li><code>youtube.readonly</code> — to read your channel’s name and avatar (to show which channel is connected) and the
+    view, like and comment counts of the videos uploaded by the app.</li>
+</ul>
+<p>When you connect a TikTok account, the app uses TikTok’s official Login Kit and Content Posting API to read your
+basic profile (display name, avatar), to upload or publish your clips and, if you enable it, to read view counts
+of videos uploaded by the app.</p>
+<p>The app never sees or stores your Google or TikTok password. Sign-in happens on Google’s and TikTok’s own pages.</p>
+
+<h2>How the information is used</h2>
+<ul>
+  <li>Channel name and avatar — only to show you which account is connected inside the app.</li>
+  <li>Access and refresh tokens — only to upload videos and read statistics on your behalf.</li>
+  <li>View, like and comment counts of the app’s uploads — only to help the app’s local AI learn which kinds of clips
+    perform better, so it suggests better moments for you.</li>
+</ul>
+<p>The app does not use your data for advertising, does not sell it and does not build profiles of other people.</p>
+
+<h2>How the information is stored</h2>
+<p>All data is stored <b>only locally</b> on your computer, in the app’s <code>data</code> folder
+(<code>youtube.json</code>, <code>tiktok.json</code>, settings and clip files). Nothing is sent to the app’s developer.</p>
+
+<h2>Sharing</h2>
+<p>The app shares data only with the services you connect, and only to do what you asked: video files and their
+titles, descriptions and tags are sent to YouTube (Google) and TikTok when uploading. To write titles and tags, the
+app may send the clip’s transcript text to the AI service the user has set up on their own computer (Claude Code,
+under the user’s own subscription). No other third parties receive your data.</p>
+
+<h2>Cookies</h2>
+<p>The app does not use cookies and does not place tracking technologies on your device. This website does not use
+cookies or analytics either.</p>
+
+<h2>How to revoke access and delete your data</h2>
+<ul>
+  <li>Disconnect a channel in the app: <b>Settings → YouTube Shorts → trash icon</b> next to the channel. This deletes its
+    tokens from your computer.</li>
+  <li>Revoke the app’s access at any time on the
+    <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>
+    (for TikTok — in TikTok’s settings: Security → Manage app permissions).</li>
+  <li>Delete all stored data by removing the app’s <code>data</code> folder.</li>
+</ul>
+<p>Stored statistics are kept while the clip exists in the app; clips are deleted automatically after the number of days
+set by the user. Videos already uploaded to YouTube or TikTok stay on your channel until you delete them there.</p>
+
+<h2>Children</h2>
+<p>The app is not intended for children under 13 and does not knowingly collect data from them.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy: <a href="mailto:krivonossergei103@gmail.com">krivonossergei103@gmail.com</a></p>
+
+<hr>
+<h2 lang="ru">Кратко по-русски</h2>
+<p lang="ru">Dota Clipper работает только на вашем компьютере. Доступ к YouTube и TikTok нужен, чтобы заливать выбранные
+клипы на ваш канал и смотреть их просмотры. Токены и статистика хранятся только локально в папке <code>data</code>,
+разработчику ничего не отправляется. Отключить доступ можно в настройках приложения или на
+<a href="https://security.google.com/settings/security/permissions">странице безопасности Google</a>.</p>
+</main>
+<footer>Dota Clipper · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></footer>
+</body>
+</html>
